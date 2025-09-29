@@ -13,7 +13,7 @@
 - Configuration file (.tf 파일)은 읽거나 처리하지 않음
 - Credentials는 사용하지만 "처리"하는 건 아님 (이미 설정된 credential을 사용할 뿐)
 
-정답이 **C와 D (Credentials와 Cloud provider)**인 이유:
+정답이 C와 D (Credentials와 Cloud provider)인 이유:
 
 1. **Credentials (C)**: refresh는 이미 구성된 credential을 사용해서 API 호출을 하는 것이지, credential 자체를 처리하거나 검증하는 명령어가 아님
 

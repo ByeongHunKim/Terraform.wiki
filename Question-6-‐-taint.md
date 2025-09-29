@@ -8,12 +8,12 @@ and realize that you need to rerun the script.
 Which of the following commands would you use first?
 ```
 
-**한글 해석:**
+**해석:**
 - `null_resource.run_script`라는 이름의 null resource에서 local-exec provisioner를 실행했습니다
 - 그런데 스크립트를 **다시 실행**해야 한다는 것을 깨달았습니다
 - 어떤 명령어를 **먼저** 사용해야 할까요?
 
-## 문제 코드 (추정)
+## 예시 코드
 
 ```hcl
 resource "null_resource" "run_script" {
@@ -111,10 +111,6 @@ terraform plan -target=null_resource.run_script
 # 결과: No changes. Your infrastructure matches the configuration.
 # ❌ provisioner가 실행되지 않음!
 ```
-
-## 왜 "먼저"라는 단어가 중요한가?
-
-문제에서 **"which command would you use first?"**라고 물었습니다.
 
 정답 A의 프로세스:
 ```mermaid

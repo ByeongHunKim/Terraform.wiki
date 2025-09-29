@@ -58,4 +58,4 @@ resource "aws_instance" "example" {
 
 Provider block의 내용이 비어있을 경우 생략할 수 있습니다. 따라서 "모든 Terraform configuration에 provider block이 필수"라는 진술은 **False**입니다.
 
-Terraform Associate 003 시험에서는 이러한 세부 사항을 정확히 이해하는 것이 중요합니다. Provider block은 해당 provider가 특정 설정을 요구할 때만 필수입니다.
+Provider block은 해당 provider가 특정 설정을 요구할 때만 필수입니다.

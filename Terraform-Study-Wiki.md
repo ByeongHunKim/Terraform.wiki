@@ -15,3 +15,7 @@
 - ecs 환경 구성
    - ci/cd pipeline 에서 장기자격증명(accesskey) 사용을 하지 않고 ecr, ecs task update 등 role 수행하도록 구성
    - sts 기반 trust relationship 구성 여부
+
+---
+
+## Terraform Associate 003

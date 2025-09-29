@@ -2,8 +2,6 @@
 
 이 문제는 Terraform state와 실제 인프라 간의 동기화에 관한 중요한 개념을 다루고 있음.
 
-공식 문서를 확인해보니 답은 **A (Run terraform refresh)** 가 맞음.
-
 ## 왜 terraform refresh가 정답인가
 
 수동으로 인프라를 삭제했을 때, Terraform의 state 파일은 여전히 그 리소스가 존재한다고 기록하고 있음. 이 불일치를 해결하려면:

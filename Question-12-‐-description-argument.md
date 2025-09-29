@@ -1,8 +1,8 @@
 # [Question 12](https://secexams.com/exams/HashiCorp/terraform-associate/250251/)
 
-이 문제의 답은 **B (False)**가 맞다.
+이 문제의 답은 B (False)가 맞다.
 
-공식 문서를 확인해보니 variables와 outputs의 `description` 인자는 state file에 저장되지 않음.
+variables와 outputs의 `description` 인자는 state file에 저장되지 않음.
 
 ## 핵심 내용
 

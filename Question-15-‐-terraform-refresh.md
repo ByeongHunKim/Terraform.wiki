@@ -22,4 +22,4 @@
 **Most Voted가 B (Configuration file)인 이유:**
 실제로 refresh는 .tf 파일을 전혀 읽지 않음. 오직 state file만 읽어서 그 안에 있는 리소스들의 현재 상태를 클라우드에서 조회해옴. 그래서 configuration file이 변경되어도 refresh는 그걸 반영하지 않음.
 
-결론적으로 **정답은 B와 C, D 모두 해당**될 수 있지만, 가장 명확한 답은 **B (Configuration file)**다. refresh는 설정 파일을 전혀 처리하지 않고 순수하게 state와 실제 인프라만 동기화함.
+결론적으로 정답은 B와 C, D 모두 해당**될 수 있지만, 가장 명확한 답은 **B (Configuration file)다. refresh는 설정 파일을 전혀 처리하지 않고 순수하게 state와 실제 인프라만 동기화함.

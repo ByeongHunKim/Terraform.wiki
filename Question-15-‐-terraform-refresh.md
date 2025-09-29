@@ -17,7 +17,7 @@
 
 1. **Credentials (C)**: refresh는 이미 구성된 credential을 사용해서 API 호출을 하는 것이지, credential 자체를 처리하거나 검증하는 명령어가 아님
 
-2. **Cloud provider (D)**: 이건 약간 애매한데, refresh는 cloud provider API를 호출하긴 하지만 provider 설정 자체를 "처리"하지는 않음. provider 블록을 읽거나 초기화하는 작업은 `terraform init`의 역할임
+2. **Cloud provider (D)**: refresh는 cloud provider API를 호출하긴 하지만 provider 설정 자체를 "처리"하지는 않음. provider 블록을 읽거나 초기화하는 작업은 `terraform init`의 역할임
 
 **Most Voted가 B (Configuration file)인 이유:**
 실제로 refresh는 .tf 파일을 전혀 읽지 않음. 오직 state file만 읽어서 그 안에 있는 리소스들의 현재 상태를 클라우드에서 조회해옴. 그래서 configuration file이 변경되어도 refresh는 그걸 반영하지 않음.
